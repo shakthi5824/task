@@ -1,0 +1,76 @@
+
+
+//let print_head = document.getElementById('print_head');
+//let business_head = document.getElementById('business_head');
+//let fulfilment_head = document.getElementById('fulfilment_head');
+//let data_head = document.getElementById('data_head');
+//let digital_head = document.getElementById('digital_head');
+
+let smalllap = window.matchMedia('(max-width: 1024px)');
+let smallpad = window.matchMedia('(max-width: 768px)');
+
+let icon_content = document.getElementById('icon_content');
+let menu_head = document.querySelector('.menu_head')
+
+//if (smallpad.matches) {
+//    icon_content.classList.remove('content-wrapper');
+//    icon_content.classList.remove('w-container');
+//}
+
+//function printhead() {
+//    menu_head.classList.add('main_head');
+//    print_head.classList.remove('main_head');
+//}
+//function businesshead() {
+//    menu_head.classList.add('main_head');
+//    business_head.classList.remove('main_head');
+//}
+
+//function fulfilmentshead() {
+//    menu_head.classList.add('main_head');
+//    fulfilment_head.classList.remove('main_head');
+//}
+
+//function datahead() {
+//    menu_head.classList.add('main_head');
+//    data_head.classList.remove('main_head');
+//}
+//function digitalhead() {
+//    menu_head.classList.add('main_head');
+//    digital_head.classList.remove('main_head');
+//}
+
+//window.addEventListener('DOMContentLoaded', () => {
+//    printhead()
+//    businesshead()
+//    fulfilmentshead()
+//    datahead()
+//    digitalhead()
+//})
+
+//window.addEventListener('resize', reportWindowSize);
+//function reportWindowSize() {
+//    location.reload();
+//}
+
+
+$("#printhead").click(() => {
+    $(".menu_head").addClass("main_head");
+    $("#print_head").removeClass("main_head");
+})
+$("#business").click(() => {
+    $(".menu_head").addClass("main_head");
+    $("#business_head").removeClass("main_head");
+})
+$("#fulfilment").click(() => {
+    $(".menu_head").addClass("main_head");
+    $("#fulfilment_head").removeClass("main_head");
+})
+$("#datahead").click(() => {
+    $(".menu_head").addClass("main_head");
+    $("#data_head").removeClass("main_head");
+})
+$("#digitalhead").click(() => {
+    $(".menu_head").addClass("main_head");
+    $("#digital_head").removeClass("main_head");
+})

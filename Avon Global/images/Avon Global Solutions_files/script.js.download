@@ -1,0 +1,579 @@
+
+
+$(document).ready(function () {
+    $("#dropbtn").click(function (e) {
+        $('html, body').animate({
+            scrollTop: $("#serTwo").offset().top
+        }, 1000);
+    })
+
+    $("#courierbtn").click(function (e) {
+        $('html, body').animate({
+            scrollTop: $("#serOne").offset().top
+        }, 1000);
+    })
+
+    $("#postbtn").click(function (e) {
+        $('html, body').animate({
+            scrollTop: $("#serThree").offset().top
+        }, 1000);
+        e.preventDefault()
+    });
+})
+
+window.addEventListener('DOMContentLoaded', () => {
+    myPrint()
+    data_receive()
+})
+
+
+let zero = document.querySelector("#print");
+let one = document.querySelector("#log");
+let two = document.querySelector("#back-service");
+let three = document.querySelector("#soft-it");
+let seven = document.querySelector("#print-process");
+let six = document.querySelector("#dis-mail");
+let four = document.querySelector("#call-query");
+let five = document.querySelector("#soft-service");
+
+function myPrint() {
+    zero.classList.remove('common-none');
+    one.classList.add('common-none');
+    two.classList.add('common-none');
+    three.classList.add('common-none');
+    four.classList.remove('current-head');
+    five.classList.remove('current-head');
+    six.classList.remove('current-head');
+    seven.classList.add('current-head');
+}
+
+function myLog() {
+    zero.classList.add('common-none');
+    one.classList.remove('common-none');
+    two.classList.add('common-none');
+    three.classList.add('common-none');
+    four.classList.remove('current-head');
+    five.classList.remove('current-head');
+    six.classList.add('current-head');
+    seven.classList.remove('current-head');
+}
+
+function myBack() {
+    zero.classList.add('common-none');
+    one.classList.add('common-none');
+    two.classList.remove('common-none');
+    three.classList.add('common-none');
+    four.classList.add('current-head');
+    five.classList.remove('current-head');
+    six.classList.remove('current-head');
+    seven.classList.remove('current-head');
+}
+
+function mySoft() {
+    zero.classList.add('common-none');
+    one.classList.add('common-none');
+    two.classList.add('common-none');
+    three.classList.remove('common-none');
+    four.classList.remove('current-head');
+    five.classList.add('current-head');
+    six.classList.remove('current-head');
+    seven.classList.remove('current-head');
+}
+
+let done = document.querySelector('#data_con');
+let dtwo = document.querySelector('#production_con');
+let dthree = document.querySelector('#process_con');
+let dfour = document.querySelector('#report_con');
+let dfive = document.querySelector('#track_con');
+//let dsix = document.querySelector('#automate_con');
+let dseven = document.querySelector('#dispatch_con');
+let deight = document.querySelector('#return_con');
+let circle = document.querySelector('[data-name ="Ellipse_001"]');
+let circleOne = document.querySelector('[data-name ="Ellipse_002"]');
+let circleTwo = document.querySelector('[data-name ="Ellipse_003"]');
+let circleThree = document.querySelector('[data-name ="Ellipse_004"]');
+let circleFour = document.querySelector('[data-name ="Ellipse_005"]');
+//let circleFive = document.querySelector('[data-name ="Ellipse_006"]');
+let circleSix = document.querySelector('[data-name ="Ellipse_007"]');
+let circleSeven = document.querySelector('[data-name ="Ellipse_008"]');
+let path = document.querySelector('[data-name ="Path_001"]');
+let pathOne = document.querySelector('[data-name ="Path_002"]');
+let pathTwo = document.querySelector('[data-name ="Path_003"]');
+let pathThree = document.querySelectorAll('[data-name = "Path_004"]');
+let pathFour = document.querySelector('[data-name ="Path_005"]');
+let pathFive = document.querySelectorAll('[data-name = "Path_0006"]');
+let pathSix = document.querySelectorAll('[data-name = "Path_0007"]');
+let pathSeven = document.querySelectorAll('[data-name = "Path_008"]');
+let border_a = document.querySelector('#dis_1');
+let border_b = document.querySelector('#dis_2');
+let border_c = document.querySelector('#dis_3');
+let border_d = document.querySelector('#dis_4');
+let border_e = document.querySelector('#dis_5');
+// let border_f = document.querySelector('#dis_6');
+let border_g = document.querySelector('#dis_7');
+let border_h = document.querySelector('#dis_8');
+let firstDiv = document.getElementById('firstDiv');
+let secondDiv = document.getElementById('secondDiv');
+let thirdDiv = document.getElementById('thirdDiv');
+//let fourthDiv = document.getElementById('fourthDiv');
+let fifthDiv = document.getElementById('fifthDiv');
+//let sixthDiv = document.getElementById('sixthDiv');
+let seventhDiv = document.getElementById('seventhDiv');
+let EighthDiv = document.getElementById('EighthDiv');
+
+
+
+function process() {
+    done.classList.add('common-none');
+    dtwo.classList.add('common-none');
+    dthree.classList.remove('common-none');
+    dfour.classList.add('common-none');
+    dfive.classList.add('common-none');
+   // dsix.classList.add('common-none');
+    dseven.classList.add('common-none');
+    deight.classList.add('common-none');
+    circle.style.fill = '#2a79aa';
+    circleOne.style.fill = '#fff';
+    circleTwo.style.fill = '#fff';
+    circleThree.style.fill = '#fff';
+    circleFour.style.fill = '#fff';
+    //circleFive.style.fill = '#fff';
+    circleSix.style.fill = '#fff';
+    circleSeven.style.fill = '#fff';
+    path.style.fill = '#fff';
+    path.style.stroke = "#fff"
+    pathOne.style.fill = '#2a79aa';
+    pathTwo.style.fill = '#2a79aa';
+    pathThree.forEach(el => {
+        el.style.fill = '#2a79aa';
+    });
+    pathFour.style.fill = '#2a79aa';
+    pathFour.style.stroke = '#2a79aa';
+    pathFive.forEach(fl => {
+        fl.style.fill = '#2a79aa';
+    });
+    pathSix.forEach(gl => {
+        gl.style.fill = '#2a79aa';
+    });
+    pathSeven.forEach(hl => {
+        hl.style.fill = '#2a79aa';
+        hl.style.stroke = '#2a79aa';
+    });
+    border_a.classList.add('borderh');
+    border_b.classList.remove('borderh');
+    border_c.classList.remove('borderh');
+    border_d.classList.remove('borderh');
+    border_e.classList.remove('borderh');
+    //border_f.classList.remove('borderh');
+    border_g.classList.remove('borderh');
+    border_h.classList.remove('borderh');
+    firstDiv.style.setProperty('--blue', '#2a79aa');
+    secondDiv.style.setProperty('--blue', '#8f8f8f');
+    thirdDiv.style.setProperty('--blue', '#8f8f8f');
+    //fourthDiv.style.setProperty('--blue', '#8f8f8f');
+    fifthDiv.style.setProperty('--blue', '#8f8f8f');
+    //sixthDiv.style.setProperty('--blue', '#8f8f8f');
+    seventhDiv.style.setProperty('--blue', '#2a79aa');
+    EighthDiv.style.setProperty('--blue', '#8f8f8f');
+}
+
+function dispactch() {
+    done.classList.add('common-none');
+    dtwo.classList.add('common-none');
+    dthree.classList.add('common-none');
+    dfour.classList.add('common-none');
+    dfive.classList.add('common-none');
+   // dsix.classList.add('common-none');
+    dseven.classList.remove('common-none');
+    deight.classList.add('common-none');
+    circle.style.fill = '#fff';
+    circleOne.style.fill = '#2a79aa';
+    circleTwo.style.fill = '#fff';
+    circleThree.style.fill = '#fff';
+    circleFour.style.fill = '#fff';
+    //circleFive.style.fill = '#fff';
+    circleSix.style.fill = '#fff';
+    circleSeven.style.fill = '#fff';
+    path.style.fill = '#2a79aa';
+    pathOne.style.fill = '#fff';
+    pathTwo.style.fill = '#2a79aa';
+    pathThree.forEach(el => {
+        el.style.fill = '#2a79aa';
+    });
+    pathFour.style.fill = '#2a79aa';
+    pathFour.style.stroke = '#2a79aa';
+    pathFive.forEach(fl => {
+        fl.style.fill = '#2a79aa';
+    });
+    pathSix.forEach(gl => {
+        gl.style.fill = '#2a79aa';
+    });
+    pathSeven.forEach(hl => {
+        hl.style.fill = '#2a79aa';
+        hl.style.stroke = '#2a79aa';
+    });
+    border_a.classList.remove('borderh');
+    border_b.classList.add('borderh');
+    border_c.classList.remove('borderh');
+    border_d.classList.remove('borderh');
+    border_e.classList.remove('borderh');
+    //border_f.classList.remove('borderh');
+    border_g.classList.remove('borderh');
+    border_h.classList.remove('borderh');
+    firstDiv.style.setProperty('--blue', '#2a79aa');
+    secondDiv.style.setProperty('--blue', '#2a79aa');
+    thirdDiv.style.setProperty('--blue', '#2a79aa');
+    //fourthDiv.style.setProperty('--blue', '#8f8f8f');
+    fifthDiv.style.setProperty('--blue', '#8f8f8f');
+    //sixthDiv.style.setProperty('--blue', '#2a79aa');
+    seventhDiv.style.setProperty('--blue', '#2a79aa');
+    EighthDiv.style.setProperty('--blue', '#8f8f8f');
+}
+
+function production() {
+    done.classList.add('common-none');
+    dtwo.classList.remove('common-none');
+    dthree.classList.add('common-none');
+    dfour.classList.add('common-none');
+    dfive.classList.add('common-none');
+    //dsix.classList.add('common-none');
+    dseven.classList.add('common-none');
+    deight.classList.add('common-none');
+    circle.style.fill = '#fff';
+    circleOne.style.fill = '#fff';
+    circleTwo.style.fill = '#2a79aa';
+    circleThree.style.fill = '#fff';
+    circleFour.style.fill = '#fff';
+    //circleFive.style.fill = '#fff';
+    circleSix.style.fill = '#fff';
+    circleSeven.style.fill = '#fff';
+    path.style.fill = '#2a79aa';
+    pathOne.style.fill = '#2a79aa';
+    pathTwo.style.fill = '#fff';
+    pathThree.forEach(el => {
+        el.style.fill = '#2a79aa';
+    });
+    pathFour.style.fill = '#2a79aa';
+    pathFour.style.stroke = '#2a79aa';
+    pathFive.forEach(fl => {
+        fl.style.fill = '#2a79aa';
+    });
+    pathSix.forEach(gl => {
+        gl.style.fill = '#2a79aa';
+    });
+    pathSeven.forEach(hl => {
+        hl.style.fill = '#2a79aa';
+        hl.style.stroke = '#2a79aa';
+    });
+    border_a.classList.remove('borderh');
+    border_b.classList.remove('borderh');
+    border_c.classList.add('borderh');
+    border_d.classList.remove('borderh');
+    border_e.classList.remove('borderh');
+    //border_f.classList.remove('borderh');
+    border_g.classList.remove('borderh');
+    border_h.classList.remove('borderh');
+    firstDiv.style.setProperty('--blue', '#2a79aa');
+    secondDiv.style.setProperty('--blue', '#8f8f8f');
+    thirdDiv.style.setProperty('--blue', '#2a79aa');
+    fourthDiv.style.setProperty('--blue', '#8f8f8f');
+    fifthDiv.style.setProperty('--blue', '#8f8f8f');
+    //sixthDiv.style.setProperty('--blue', '#8f8f8f');
+    seventhDiv.style.setProperty('--blue', '#2a79aa');
+    EighthDiv.style.setProperty('--blue', '#8f8f8f');
+}
+
+function report() {
+    done.classList.add('common-none');
+    dtwo.classList.add('common-none');
+    dthree.classList.add('common-none');
+    dfour.classList.remove('common-none');
+    dfive.classList.add('common-none');
+   // dsix.classList.add('common-none');
+    dseven.classList.add('common-none');
+    deight.classList.add('common-none');
+    circle.style.fill = '#fff';
+    circleOne.style.fill = '#fff';
+    circleTwo.style.fill = '#fff';
+    circleThree.style.fill = '#2a79aa';
+    circleFour.style.fill = '#fff';
+   // circleFive.style.fill = '#fff';
+    circleSix.style.fill = '#fff';
+    circleSeven.style.fill = '#fff';
+    path.style.fill = '#2a79aa';
+    pathOne.style.fill = '#2a79aa';
+    pathTwo.style.fill = '#2a79aa';
+    pathThree.forEach(el => {
+        el.style.fill = '#fff';
+    });
+    pathFour.style.fill = '#2a79aa';
+    pathFour.style.stroke = '#2a79aa';
+    pathFive.forEach(fl => {
+        fl.style.fill = '#2a79aa';
+    });
+    pathSix.forEach(gl => {
+        gl.style.fill = '#2a79aa';
+    });
+    pathSeven.forEach(hl => {
+        hl.style.fill = '#2a79aa';
+        hl.style.stroke = '#2a79aa';
+    });
+    border_a.classList.remove('borderh');
+    border_b.classList.remove('borderh');
+    border_c.classList.remove('borderh');
+    border_d.classList.add('borderh');
+    border_e.classList.remove('borderh');
+    //border_f.classList.remove('borderh');
+    border_g.classList.remove('borderh');
+    border_h.classList.remove('borderh');
+    firstDiv.style.setProperty('--blue', '#2a79aa');
+    secondDiv.style.setProperty('--blue', '#2a79aa');
+    thirdDiv.style.setProperty('--blue', '#2a79aa');
+    fourthDiv.style.setProperty('--blue', '#2a79aa');
+    fifthDiv.style.setProperty('--blue', '#2a79aa');
+    //sixthDiv.style.setProperty('--blue', '#2a79aa');
+    seventhDiv.style.setProperty('--blue', '#2a79aa');
+    EighthDiv.style.setProperty('--blue', '#2a79aa');
+}
+
+function tracking() {
+    done.classList.add('common-none');
+    dtwo.classList.add('common-none');
+    dthree.classList.add('common-none');
+    dfour.classList.add('common-none');
+    dfive.classList.remove('common-none');
+   // dsix.classList.add('common-none');
+    dseven.classList.add('common-none');
+    deight.classList.add('common-none');
+    circle.style.fill = '#fff';
+    circleOne.style.fill = '#fff';
+    circleTwo.style.fill = '#fff';
+    circleThree.style.fill = '#fff';
+    circleFour.style.fill = '#2a79aa';
+    //circleFive.style.fill = '#fff';
+    circleSix.style.fill = '#fff';
+    circleSeven.style.fill = '#fff';
+    path.style.fill = '#2a79aa';
+    pathOne.style.fill = '#2a79aa';
+    pathTwo.style.fill = '#2a79aa';
+    pathThree.forEach(el => {
+        el.style.fill = '#2a79aa';
+    });
+    pathFour.style.fill = '#fff';
+    pathFour.style.stroke = '#fff';
+    pathFive.forEach(fl => {
+        fl.style.fill = '#2a79aa';
+    });
+    pathSix.forEach(gl => {
+        gl.style.fill = '#2a79aa';
+    });
+    pathSeven.forEach(hl => {
+        hl.style.fill = '#2a79aa';
+        hl.style.stroke = '#2a79aa';
+    });
+    border_a.classList.remove('borderh');
+    border_b.classList.remove('borderh');
+    border_c.classList.remove('borderh');
+    border_d.classList.remove('borderh');
+    border_e.classList.add('borderh');
+    //border_f.classList.remove('borderh');
+    border_g.classList.remove('borderh');
+    border_h.classList.remove('borderh');
+    firstDiv.style.setProperty('--blue', '#2a79aa');
+    secondDiv.style.setProperty('--blue', '#2a79aa');
+    thirdDiv.style.setProperty('--blue', '#2a79aa');
+    fourthDiv.style.setProperty('--blue', '#8f8f8f');
+    fifthDiv.style.setProperty('--blue', '#2a79aa');
+    //sixthDiv.style.setProperty('--blue', '#2a79aa');
+    seventhDiv.style.setProperty('--blue', '#2a79aa');
+    EighthDiv.style.setProperty('--blue', '#8f8f8f');
+}
+
+//function automated() {
+//    done.classList.add('common-none');
+//    dtwo.classList.add('common-none');
+//    dthree.classList.add('common-none');
+//    dfour.classList.add('common-none');
+//    dfive.classList.add('common-none');
+//    dsix.classList.remove('common-none');
+//    dseven.classList.add('common-none');
+//    deight.classList.add('common-none');
+//    circle.style.fill = '#fff';
+//    circleOne.style.fill = '#fff';
+//    circleTwo.style.fill = '#fff';
+//    circleThree.style.fill = '#fff';
+//    circleFour.style.fill = '#fff';
+//    circleFive.style.fill = '#2a79aa';
+//    circleSix.style.fill = '#fff';
+//    circleSeven.style.fill = '#fff';
+//    path.style.fill = '#2a79aa';
+//    pathOne.style.fill = '#2a79aa';
+//    pathTwo.style.fill = '#2a79aa';
+//    pathThree.forEach(el => {
+//        el.style.fill = '#2a79aa';
+//    });
+//    pathFour.style.fill = '#2a79aa';
+//    pathFour.style.stroke = '#2a79aa';
+//    pathFive.forEach(fl => {
+//        fl.style.fill = '#fff';
+//    });
+//    pathSix.forEach(gl => {
+//        gl.style.fill = '#2a79aa';
+//    });
+//    pathSeven.forEach(hl => {
+//        hl.style.fill = '#2a79aa';
+//        hl.style.stroke = '#2a79aa';
+//    });
+//    border_a.classList.remove('borderh');
+//    border_b.classList.remove('borderh');
+//    border_c.classList.remove('borderh');
+//    border_d.classList.remove('borderh');
+//    border_e.classList.remove('borderh');
+//    border_f.classList.add('borderh');
+//    border_g.classList.remove('borderh');
+//    border_h.classList.remove('borderh');
+//    firstDiv.style.setProperty('--blue', '#2a79aa');
+//    secondDiv.style.setProperty('--blue', '#8f8f8f');
+//    thirdDiv.style.setProperty('--blue', '#2a79aa');
+//    fourthDiv.style.setProperty('--blue', '#8f8f8f');
+//    fifthDiv.style.setProperty('--blue', '#8f8f8f');
+//    sixthDiv.style.setProperty('--blue', '#2a79aa');
+//    seventhDiv.style.setProperty('--blue', '#2a79aa');
+//    EighthDiv.style.setProperty('--blue', '#8f8f8f');
+//}
+
+function data_receive() {
+    done.classList.remove('common-none');
+    dtwo.classList.add('common-none');
+    dthree.classList.add('common-none');
+    dfour.classList.add('common-none');
+    dfive.classList.add('common-none');
+   // dsix.classList.add('common-none');
+    dseven.classList.add('common-none');
+    deight.classList.add('common-none');
+    circle.style.fill = '#fff';
+    circleOne.style.fill = '#fff';
+    circleTwo.style.fill = '#fff';
+    circleThree.style.fill = '#fff';
+    circleFour.style.fill = '#fff';
+    //circleFive.style.fill = '#fff';
+    circleSix.style.fill = '#2a79aa';
+    circleSeven.style.fill = '#fff';
+    path.style.fill = '#2a79aa';
+    pathOne.style.fill = '#2a79aa';
+    pathTwo.style.fill = '#2a79aa';
+    pathThree.forEach(el => {
+        el.style.fill = '#2a79aa';
+    });
+    pathFour.style.fill = '#2a79aa';
+    pathFour.style.stroke = '#2a79aa';
+    pathFive.forEach(fl => {
+        fl.style.fill = '#2a79aa';
+    });
+    pathSix.forEach(gl => {
+        gl.style.fill = '#fff';
+    });
+    pathSeven.forEach(hl => {
+        hl.style.fill = '#2a79aa';
+        hl.style.stroke = '#2a79aa';
+    });
+    border_a.classList.remove('borderh');
+    border_b.classList.remove('borderh');
+    border_c.classList.remove('borderh');
+    border_d.classList.remove('borderh');
+    border_e.classList.remove('borderh');
+    //border_f.classList.remove('borderh');
+    border_g.classList.add('borderh');
+    border_h.classList.remove('borderh');
+    firstDiv.style.setProperty('--blue', '#8f8f8f');
+    secondDiv.style.setProperty('--blue', '#8f8f8f');
+    thirdDiv.style.setProperty('--blue', '#8f8f8f');
+    fourthDiv.style.setProperty('--blue', '#8f8f8f');
+    fifthDiv.style.setProperty('--blue', '#8f8f8f');
+    //sixthDiv.style.setProperty('--blue', '#8f8f8f');
+    seventhDiv.style.setProperty('--blue', '#2a79aa');
+    EighthDiv.style.setProperty('--blue', '#8f8f8f');
+}
+
+function return_handeling() {
+    done.classList.add('common-none');
+    dtwo.classList.add('common-none');
+    dthree.classList.add('common-none');
+    dfour.classList.add('common-none');
+    dfive.classList.add('common-none');
+    //dsix.classList.add('common-none');
+    dseven.classList.add('common-none');
+    deight.classList.remove('common-none');
+    circle.style.fill = '#fff';
+    circleOne.style.fill = '#fff';
+    circleTwo.style.fill = '#fff';
+    circleThree.style.fill = '#fff';
+    circleFour.style.fill = '#fff';
+    //circleFive.style.fill = '#fff';
+    circleSix.style.fill = '#fff';
+    circleSeven.style.fill = '#2a79aa';
+    path.style.fill = '#2a79aa';
+    pathOne.style.fill = '#2a79aa';
+    pathTwo.style.fill = '#2a79aa';
+    pathThree.forEach(el => {
+        el.style.fill = '#2a79aa';
+    });
+    pathFour.style.fill = '#2a79aa';
+    pathFour.style.stroke = '#2a79aa';
+    pathFive.forEach(fl => {
+        fl.style.fill = '#2a79aa';
+    });
+    pathSix.forEach(gl => {
+        gl.style.fill = '#2a79aa';
+    });
+    pathSeven.forEach(hl => {
+        hl.style.fill = '#fff';
+        hl.style.stroke = '#fff';
+    });
+    border_a.classList.remove('borderh');
+    border_b.classList.remove('borderh');
+    border_c.classList.remove('borderh');
+    border_d.classList.remove('borderh');
+    border_e.classList.remove('borderh');
+    //border_f.classList.remove('borderh');
+    border_g.classList.remove('borderh');
+    border_h.classList.add('borderh');
+    firstDiv.style.setProperty('--blue', '#2a79aa');
+    secondDiv.style.setProperty('--blue', '#2a79aa');
+    thirdDiv.style.setProperty('--blue', '#2a79aa');
+    //fourthDiv.style.setProperty('--blue', '#8f8f8f');
+    fifthDiv.style.setProperty('--blue', '#2a79aa');
+    //sixthDiv.style.setProperty('--blue', '#2a79aa');
+    seventhDiv.style.setProperty('--blue', '#2a79aa');
+    EighthDiv.style.setProperty('--blue', '#2a79aa');
+}
+
+
+
+let add_height = document.getElementById('navbar-fixed');
+$(document).ready(function () {
+    if ($(".counter_container").length > 0) {
+        let a = 0;
+        $(window).scroll(function () {
+            let Top = $('.counter_container').offset().top - window.innerHeight;
+            if (a == 0 && $(window).scrollTop() >= Top) {
+
+                $('.count').each(function () {
+                    $(this).prop('Counter', 0).animate({
+                        Counter: $(this).text()
+                    },
+                        {
+                            duration: 4000,
+                            easing: 'swing',
+                            step: function (now) {
+                                $(this).text(Math.ceil(now));
+                            }
+                        });
+                });
+                a = 1;
+            }
+        })
+    }
+})
+
+
